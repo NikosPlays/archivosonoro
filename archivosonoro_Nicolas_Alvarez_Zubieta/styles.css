@@ -1,0 +1,92 @@
+/* Estilo general para el fondo de la página de terror */
+body {
+    background: radial-gradient(circle, #4a0000 0%, #0a0000 100%);
+    background-attachment: fixed;
+    color: #f0f0f0;
+    font-family: sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Títulos generales */
+h2, h3 {
+    color: #ff3333;
+    font-family: 'Courier New', Courier, monospace;
+    text-shadow: 0 0 8px rgba(255, 0, 0, 0.6);
+}
+
+/* Enlaces de advertencia */
+nav a {
+    color: #ff3333;
+    text-decoration: none;
+    font-weight: bold;
+    border: 1px dashed #ff3333;
+    padding: 10px;
+    display: inline-block;
+    margin: 15px 0;
+}
+
+/* Distribución de las cajas en la pantalla */
+.contenedor-cajas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+    gap: 30px;
+    padding: 20px 0;
+}
+
+/* Estilo base de cada caja de información */
+.tarjeta-terror {
+    background-color: #0c0809;
+    border: 1px solid #261517;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7);
+    
+    /* Esta línea hace que el alumbrado se encienda de manera suave en 0.4 segundos */
+    transition: all 0.4s ease-in-out; 
+}
+
+/* Efecto de alumbrado cuando pasas el mouse por encima de la caja */
+.tarjeta-terror:hover {
+    border-color: #ff3333;
+    
+    /* Genera el resplandor rojo de neón terrorífico */
+    box-shadow: 0 0 30px rgba(255, 51, 51, 0.8);
+    
+    /* Hace que la caja se eleve ligeramente */
+    transform: translateY(-5px);
+}
+
+/* Estilos internos de la caja sin alterar las propiedades heredadas */
+.tarjeta-terror h3 {
+    margin-top: 0;
+}
+
+.tarjeta-terror p {
+    color: #8c8485;
+    font-size: 14px;
+}
+
+.tarjeta-terror audio {
+    width: 100%;
+    margin: 10px 0;
+}
+
+.tarjeta-terror figure {
+    margin: 15px 0 0 0;
+}
+
+.tarjeta-terror figcaption {
+    color: #5c5455;
+    font-size: 12px;
+    font-style: italic;
+    margin-top: 5px;
+}
+
+/* Sección del video inferior */
+#registro-visual {
+    margin-top: 50px;
+    border-top: 2px solid #261517;
+    padding-top: 30px;
+    text-align: center;
+}
