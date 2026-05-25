@@ -7,7 +7,11 @@ body {
     margin: 0;
     padding: 20px;
 }
+.titulo h2{
+    text-align: center;
+    color: violet;
 
+}
 /* Títulos generales */
 h2, h3 {
     color: #ff3333;
@@ -84,9 +88,15 @@ nav a {
 }
 
 /* Sección del video inferior */
-#registro-visual {
+#registro-visual{
     margin-top: 50px;
     border-top: 2px solid #261517;
     padding-top: 30px;
     text-align: center;
+}
+
+
+#contactos { color: red;
+
+
 }
